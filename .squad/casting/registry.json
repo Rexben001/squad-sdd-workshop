@@ -1,0 +1,44 @@
+{
+  "agents": {
+    "spec-kit-expert": {
+      "persistent_name": "Spec-Kit Expert",
+      "universe": "descriptive",
+      "role": "Spec-Kit Owner",
+      "created_at": "2026-08-28T07:41:16Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "planner": {
+      "persistent_name": "Planner",
+      "universe": "descriptive",
+      "role": "Planner / Architect",
+      "created_at": "2026-08-28T07:41:16Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "implementer": {
+      "persistent_name": "Implementer",
+      "universe": "descriptive",
+      "role": "Implementer",
+      "created_at": "2026-08-28T07:41:16Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "tester": {
+      "persistent_name": "Tester",
+      "universe": "descriptive",
+      "role": "Tester",
+      "created_at": "2026-08-28T07:41:16Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "admin": {
+      "persistent_name": "Admin",
+      "universe": "descriptive",
+      "role": "Admin",
+      "created_at": "2026-08-28T07:41:16Z",
+      "legacy_named": false,
+      "status": "active"
+    }
+  }
+}

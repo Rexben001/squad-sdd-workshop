@@ -1,0 +1,24 @@
+{
+  "universe_usage_history": [
+    {
+      "universe": "descriptive",
+      "assignment_id": "poc-rps-cli-2026-08-28",
+      "used_at": "2026-08-28T07:41:16Z"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "poc-rps-cli-2026-08-28": {
+      "assignment_id": "poc-rps-cli-2026-08-28",
+      "universe": "descriptive",
+      "created_at": "2026-08-28T07:41:16Z",
+      "description": "POC-speed squad; first objective interactive Rock-Paper-Scissors CLI in Python; spec-kit mandatory.",
+      "cast": {
+        "spec-kit-expert": "Spec-Kit Expert",
+        "planner": "Planner",
+        "implementer": "Implementer",
+        "tester": "Tester",
+        "admin": "Admin"
+      }
+    }
+  }
+}
